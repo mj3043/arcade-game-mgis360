@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Debris: Sector 7</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    
+    <!-- HUD -->
+    <div id="ui-layer">
+        <div id="score-display" class="hud-text">CREDITS: 0</div>
+        <div id="level-display" class="hud-text">SECTOR: 1</div>
+        <div id="integrity-display" class="hud-text">HULL INTEGRITY: 100%</div>
+    </div>
+
+    <!-- Scanline Overlay -->
+    <div id="scanlines"></div>
+
+    <!-- Dialogue Overlay -->
+    <div id="dialogue-overlay">
+        <div id="avatar-box">
+            <canvas id="avatar-canvas" width="100" height="100"></canvas>
+        </div>
+        <div id="text-box">
+            <div id="speaker-name">CONTROL</div>
+            <div id="dialogue-text">Initializing system...</div>
+            <div class="options-container" id="dialogue-options">
+                <!-- Buttons injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over -->
+    <div id="game-over-screen">
+        <h1>SIGNAL LOST</h1>
+        <p id="final-score" class="hud-text">CREDITS EARNED: 0</p>
+        <button id="restart-btn">REBOOT SYSTEM</button>
+    </div>
+</div>
+
+<!-- Link to external JS -->
+<script src="game.js"></script>
+</body>
+</html>
